@@ -4,4 +4,3 @@ __pycache__/
 *.dat
 *.log
 received*
-!RECEIVED_DATA_GUIDE.md
