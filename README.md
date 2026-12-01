@@ -215,3 +215,11 @@ result was approximately 38.736 dB PSNR.
 - Do not use stream tags for RF synchronization.
 - Do not add a software throttle in a hardware-timed USRP path.
 - Absolute paths in GRC/Python files must be updated in both.
+
+## Analog v2 capture analysis
+
+The saved analog v2 image/IQ dataset is analyzed in
+[`ANALOG_DATA_ANALYSIS_REPORT.md`](ANALOG_DATA_ANALYSIS_REPORT.md) and the
+Stage 2–5 reports. [`RECEIVED_DATA_GUIDE.md`](RECEIVED_DATA_GUIDE.md)
+documents file pairing and the 200 kSPS reacquisition. Reproduction commands
+and artifact scope are in [`analysis/README.md`](analysis/README.md).
